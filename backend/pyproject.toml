@@ -1,0 +1,18 @@
+[project]
+name = "agent-analyst-backend"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi",
+  "uvicorn[standard]",
+  "langgraph",
+  "langgraph-checkpoint-postgres",
+  "langchain-google-genai",
+  "langchain-groq",
+  "langchain-openai",
+  "supabase",
+  "psycopg[binary]",
+  "pandas",
+  "pydantic-settings",
+  "pytest",
+]
